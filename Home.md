@@ -19,5 +19,5 @@ Power on module by plugging in power adapter on jack connector or external suppl
 
 Connect module to host computer thru USB cable, device must be recognized automatically as serial port -no driver required.
 
-
+Connect desired channels at DB25 connector and LIN power, please follow Pinout section.
 
