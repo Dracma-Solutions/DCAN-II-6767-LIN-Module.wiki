@@ -8,3 +8,16 @@ This module is part of the DCAN-II System, is ideal to simulate master/slave dev
 - USB plug-and-play.
 - Can be power thru 12v adapter or external supply.
 
+## Setup
+### Requirements
+- USB A to B Cable.
+- Power Adapter 12VDC/500mA or external power supply.
+- Host computer.
+
+### Instructions
+Power on module by plugging in power adapter on jack connector or external supply on the therminal block, multiple DCAN-II modules could be powered thru external supply, consider min/max voltage and power consumption for each module for external power supply.
+
+Connect module to host computer thru USB cable, device must be recognized automatically as serial port -no driver required.
+
+
+
