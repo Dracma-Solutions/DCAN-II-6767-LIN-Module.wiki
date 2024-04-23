@@ -33,4 +33,6 @@ Connect desired channels at DB25 connector and LIN voltage level, please follow 
 
 ## Commanding Manual
 
-Dracma offers sowftawre solutions to control DCAN module such as LabVIEW and DLL files and DCommands as low level serial messages.
+Dracma offers software solutions to control DCAN module such as LabVIEW and DLL files and DCommands as low level serial messages.
+
+### LabVIEW Bundle
