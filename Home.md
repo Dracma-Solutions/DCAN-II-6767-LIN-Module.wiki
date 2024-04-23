@@ -1,5 +1,5 @@
 # DCAN-II 6767 LIN Module
-This module is part of the DCAN-II System, is ideal to simulate master/slave devices on 8 independent channels.
+This module is part of the DCAN-II System, is ideal to simulate master/slave devices on 8 independent channels simultaneously.
 
 ## Features
 - 8 independent channel.
