@@ -31,3 +31,6 @@ Connect module to host computer thru USB cable, device must be recognized automa
 
 Connect desired channels at DB25 connector and LIN voltage level, please follow Pinout section. Keep in mind that LIN voltage level applies to all channels.
 
+## Commanding Manual
+
+Dracma offers sowftawre solutions to control DCAN module such as LabVIEW and DLL files and DCommands as low level serial messages.
