@@ -4,7 +4,7 @@ This module is part of the DCAN-II System, is ideal to simulate master/slave dev
 ## Features
 - 8 independent channel.
 - Up to 20kbits/s speed.
-- Voltage range: 5-28V
+- LIN Voltage range: 5-28V
 - Supports 1.x, 2.x and J2602-1 LIN versions.
 - USB plug-and-play.
 - Can be powered thru 12V adapter or external supply.
@@ -20,5 +20,5 @@ Power on module by plugging in power adapter on jack connector or external suppl
 
 Connect module to host computer thru USB cable, device must be recognized automatically as serial port -no driver required.
 
-Connect desired channels at DB25 connector and LIN power, please follow Pinout section.
+Connect desired channels at DB25 connector and LIN voltage level, please follow Pinout section. Keep in mind that LIN voltage level applies to all channels.
 
