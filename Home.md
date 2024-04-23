@@ -2,12 +2,21 @@
 This module is part of the DCAN-II System, is ideal to simulate master/slave devices on 8 independent channels simultaneously.
 
 ## Features
-- 8 independent channel.
+- 8 independent channels.
 - Up to 20kbits/s speed.
-- LIN voltage range: 5-28V
+- LIN voltage range: 6-28V
 - Supports 1.x, 2.x and J2602-1 LIN versions.
 - USB plug-and-play.
 - Can be powered thru 12V adapter or external supply.
+
+## Pinout
+
+![image](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module/assets/167721123/f8d97765-967e-48c3-8348-4b4f36925c44)
+
+| Pin  | Description |
+| ------------- | ------------- |
+| 1  | LIN1  |
+| 2  | LIN2  |
 
 ## Setup
 ### Requirements
