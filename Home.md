@@ -36,3 +36,6 @@ Connect desired channels at DB25 connector and LIN voltage level, please follow 
 Dracma offers software solutions to control DCAN module such as LabVIEW and DLL files and DCommands as low level serial messages.
 
 ### LabVIEW Bundle
+Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder.
+
+You can choose weather send-received multiple frames at all desired channels using DCAN LIN Monitor.vi or send-received a DCommand (see DCommands section using the USB Terminal.vi. Furthermore, there are several sub-VIs that could be useful to develop LabVIEW projects, refer to readme file on repo for further information.
