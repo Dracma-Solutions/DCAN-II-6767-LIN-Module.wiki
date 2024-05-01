@@ -17,6 +17,17 @@ This module is part of the DCAN-II System, is ideal to simulate master/slave dev
 | ------------- | ------------- |
 | 1  | LIN1  |
 | 2  | LIN2  |
+| 3  | LIN3  |
+| 4  | LIN4  |
+| 5  | LIN5  |
+| 6  | LIN6  |
+| 7  | LIN7  |
+| 8  | LIN8  |
+| 17  | GND  |
+| 18  | GND  |
+| 19  | GND  |
+| 20  | GND  |
+| 21  | VBATT  |
 
 ## Setup
 ### Requirements
