@@ -49,7 +49,7 @@ Serial port must have basic serial configuration, follow below configuration:
 - Data bits: 8
 - Parity: None
 - Flow control: 0
-- Termination char not allowed.
+- Termination character not allowed.
 
 ## Commanding Manual
 
@@ -59,9 +59,11 @@ Dracma offers software solutions to control DCAN module such as LabVIEW and DLL 
 
 DCommands are low level command that can be send thru serial port, follow the Serial Port Configuration section to configurate the serial port.
 
-You can review DCommand structure at 6767_config(String).json file under dcommands folder. This files cointains basic information of the module and its operation.
+You can review DCommand structure at **6767_config(String).json** file under dcommands folder. This files cointains basic information of the module and its operation.
 
-To construct a sending frame take the "request" property of the requiered operation for instance "setBaudRate" so "05 47 04 1A" are tghe first bytes of the frame, then take the parameters index of this operation, in this case "baudRateParametersIndex" where "bdDec" are first to decimals of baudrate value and "bdFrac" are the 2 fractional values both must be read as hexadecimal and baudrate must be read on kbits/s units, in this example baudrate would be 19.2kbits/s so:
+To construct a sending frame take the "request" property of the requiered operation for instance "setBaudRate" so **"05 47 04 1A"** are the first bytes of the frame.
+
+Then take the parameters index of this operation, in this case "baudRateParametersIndex" where "bdDec" are first to decimals of baudrate value and "bdFrac" are the 2 fractional values both must be read as hexadecimal and baudrate must be read on kbits/s units, in this example baudrate would be **19.2kbits/s** so:
 
 - "bdDec" = 19h
 - "bdFrac" = 02h
