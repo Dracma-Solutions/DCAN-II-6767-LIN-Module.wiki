@@ -42,9 +42,33 @@ Connect module to host computer thru USB cable, device must be recognized automa
 
 Connect desired channels at DB25 connector and LIN voltage level, please follow Pinout section. Keep in mind that LIN voltage level applies to all channels.
 
+### Serial Port Configuration
+Serial port must have basic serial configuration, follow below configuration:
+
+- Baudrate: 9600
+- Data bits: 8
+- Parity: None
+- Flow control: 0
+- Termination char not allowed.
+
 ## Commanding Manual
 
 Dracma offers software solutions to control DCAN module such as LabVIEW and DLL files and DCommands as low level serial messages.
+
+### DCommands
+
+DCommands are low level command that can be send thru serial port, follow the Serial Port Configuration section to configurate the serial port.
+
+You can review DCommand structure at 6767_config(String).json file under dcommands folder. This files cointains basic information of the module and its operation.
+
+To construct a sending frame take the "request" property of the requiered operation for instance "setBaudRate" so "05 47 04 1A" are tghe first bytes of the frame, then take the parameters index of this operation, in this case "baudRateParametersIndex" where "bdDec" are first to decimals of baudrate value and "bdFrac" are the 2 fractional values both must be read as hexadecimal and baudrate must be read on kbits/s units, in this example baudrate would be 19.2kbits/s so:
+
+- "bdDec" = 19h
+- "bdFrac" = 02h
+
+Then set those values into frame following the position described on each property, in this case "bdDec" 4 and "bdFrac" 5. So frame end up being the following:
+
+-"05 47 04 1A 19 02" all must be read as hexadecimal values so serial frame will be **547041A1902h**
 
 ### LabVIEW Bundle
 Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder.
