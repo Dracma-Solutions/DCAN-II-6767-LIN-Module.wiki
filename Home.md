@@ -66,9 +66,15 @@ To construct a sending frame take the "request" property of the requiered operat
 - "bdDec" = 19h
 - "bdFrac" = 02h
 
-Then set those values into frame following the position described on each property, in this case "bdDec" 4 and "bdFrac" 5. So frame end up being the following:
+Then set those values into frame following the position described on each property, in this case "bdDec" 4 and "bdFrac" 5 where all positions are 0 based. So frame end up being the following:
 
--"05 47 04 1A 19 02" all must be read as hexadecimal values so serial frame will be **547041A1902h**
+- "05 47 04 1A 19 02" all must be read as hexadecimal values so serial frame will be **547041A1902h**
+
+Once this message was sent, a feedback frmae must be returned, even if this frame is write only, the positive feedback is described under every operation and is constructed like request frame, in this example the positive feedback should be:
+
+- "05 47 04 5A 19 02" all must be read as hexadecimal values so serial frame will be **547045A1902h**
+
+This confirm that device receive frame correctly, note that service byte (position 3, 0 based) was return plus 40h and baudrate remains on same positions with the value that was set.
 
 ### LabVIEW Bundle
 Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder.
