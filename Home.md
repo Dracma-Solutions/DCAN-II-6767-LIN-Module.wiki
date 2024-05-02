@@ -59,9 +59,9 @@ Dracma offers software solutions to control DCAN module such as LabVIEW and DLL 
 
 DCommands are low level command that can be send thru serial port, follow the Serial Port Configuration section to configurate the serial port.
 
-You can review DCommand structure at **6767_config(String).json** file under dcommands folder. This files cointains basic information of the module and its operation.
+Use **6767_config.json** file or **6767_config(String).json** if you are willing to work with strings. Both files are unde dcommands folder and contain basic frame structure for all operations on the module.
 
-To construct a sending frame take the "request" property of the requiered operation for instance "setBaudRate" so **"05 47 04 1A"** are the first bytes of the frame.
+To construct a DCAN frame take the "request" property of the required operation for instance "setBaudRate" so **"05 47 04 1A"** are the first bytes of the frame.
 
 Then take the parameters index of this operation, in this case "baudRateParametersIndex" where "bdDec" are first to decimals of baudrate value and "bdFrac" are the 2 fractional values both must be read as hexadecimal and baudrate must be read on kbits/s units, in this example baudrate would be **19.2kbits/s** so:
 
@@ -77,6 +77,7 @@ Once this message was sent, a feedback frmae must be returned, even if this fram
 - "05 47 04 5A 19 02" all must be read as hexadecimal values so serial frame will be **547045A1902h**
 
 This confirm that device receive frame correctly, note that service byte (position 3, 0 based) was return plus 40h and baudrate remains on same positions with the value that was set.
+
 
 ### LabVIEW Bundle
 Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder.
