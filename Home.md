@@ -29,6 +29,11 @@ This module is part of the DCAN-II System, is ideal to simulate master/slave dev
 | 20  | GND  |
 | 21  | VBATT  |
 
+**NOTE!** Power supply for DCAN device must be 9V-16V and could be plugged in therminal block A (next to jack plug) **DO NOT** plug power supply in the therminal block B (next to LEDs).
+
+
+![phoenix](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module/assets/167721123/ef5869a2-f6ec-4ed0-aa35-9ee5effd9eba)
+
 ## Setup
 ### Requirements
 - USB A to B Cable.
