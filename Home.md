@@ -78,6 +78,7 @@ Once this message was sent, a feedback frmae must be returned, even if this fram
 
 This confirm that device receive frame correctly, note that service byte (position 3, 0 based) was return plus 40h and baudrate remains on same positions with the value that was set.
 
+Feedback also contains reading data for reading requests such as send-receive LIN frames.
 
 ### LabVIEW Bundle
 Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder.
