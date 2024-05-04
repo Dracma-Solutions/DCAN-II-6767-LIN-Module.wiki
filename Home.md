@@ -74,16 +74,16 @@ Then take the parameters index of this operation, in this case "baudRateParamete
 
 Then take rest of the parameters "bdMSB" that represents first to digits of baudrate value and "bdLSB" the 2 last ones. Baudrate must be read as hexadecimal on bits/s units, in this example channel 1 will be configure to **19200 bits/s** that yields **4B00h**  so:
 
-- "bdMSB" byte must be 4Bh (19d) 
-- "bdLSB" byte must be 02h (2d)
+- "bdMSB" byte must be 4Bh
+- "bdLSB" byte must be 00h
 
 Then set those values into frame following the position described on each property, in this case "bdMSB" 4 and "bdLSB" 5 where all positions are 0 based. So frame end up being the following:
 
-- "05 47 04 1A 19 02" all must be read as hexadecimal values so serial frame will be **547041A011902h**
+- "05 47 04 1A 01 4B 00" all must be read as hexadecimal values so serial frame will be **547041A014B00h**
 
 Once this message was sent, a feedback frmae must be returned, even if this frame is write only, the positive feedback is described under every operation and is constructed like request frame, in this example the positive feedback should be:
 
-- "05 47 04 5A 19 02" all must be read as hexadecimal values so serial frame will be **547045A011902h**
+- "05 47 04 5A 01 4B 00" all must be read as hexadecimal values so serial frame will be **547045A014B00h**
 
 This confirm that device receive frame correctly, note that service byte (position 3, 0 based) was return plus 40h and baudrate remains on same positions with the value that was set.
 
