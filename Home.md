@@ -68,18 +68,22 @@ Use **6767_config.json** file or **6767_config(String).json** if you are willing
 
 To construct a DCAN frame take the "request" property of the required operation for instance "setBaudRate" so **"05 47 04 1A"** are the first bytes of the frame.
 
-Then take the parameters index of this operation, in this case "baudRateParametersIndex" where "bdDec" are first to decimals of baudrate value and "bdFrac" are the 2 fractional values both must be read as hexadecimal and baudrate must be read on kbits/s units, in this example baudrate would be **19.2kbits/s** so:
+Then take the parameters index of this operation, in this case "baudRateParametersIndex" where first paraemeter is the channel that will be configure, in this example channel 1 and must be read as hexadecimal value, so:
 
-- "bdDec" = 19h
-- "bdFrac" = 02h
+- "channel" byte must be 01h (1d) 
 
-Then set those values into frame following the position described on each property, in this case "bdDec" 4 and "bdFrac" 5 where all positions are 0 based. So frame end up being the following:
+Then take rest of the parameters "bdMSB" that represents first to digits of baudrate value and "bdLSB" the 2 last ones. Baudrate must be read as hexadecimal on bits/s units, in this example channel 1 will be configure to **19200 bits/s** that yields **4B00h**  so:
 
-- "05 47 04 1A 19 02" all must be read as hexadecimal values so serial frame will be **547041A1902h**
+- "bdMSB" byte must be 4Bh (19d) 
+- "bdLSB" byte must be 02h (2d)
+
+Then set those values into frame following the position described on each property, in this case "bdMSB" 4 and "bdLSB" 5 where all positions are 0 based. So frame end up being the following:
+
+- "05 47 04 1A 19 02" all must be read as hexadecimal values so serial frame will be **547041A011902h**
 
 Once this message was sent, a feedback frmae must be returned, even if this frame is write only, the positive feedback is described under every operation and is constructed like request frame, in this example the positive feedback should be:
 
-- "05 47 04 5A 19 02" all must be read as hexadecimal values so serial frame will be **547045A1902h**
+- "05 47 04 5A 19 02" all must be read as hexadecimal values so serial frame will be **547045A011902h**
 
 This confirm that device receive frame correctly, note that service byte (position 3, 0 based) was return plus 40h and baudrate remains on same positions with the value that was set.
 
