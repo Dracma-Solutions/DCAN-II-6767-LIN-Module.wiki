@@ -86,6 +86,4 @@ This confirm that device receive frame correctly, note that service byte (positi
 Feedback also contains reading data for reading requests such as send-receive LIN frames.
 
 ### LabVIEW Bundle
-Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder.
-
-You can choose weather send-received multiple frames at all desired channels using DCAN LIN Monitor.vi or send-received a DCommand (see DCommands section using the USB Terminal.vi. Furthermore, there are several sub-VIs that could be useful to develop LabVIEW projects, refer to readme file on repo for further information.
+Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder and use DCAN LIN Panel.vi to configure LIN parameters and send/receivec LIN frames
