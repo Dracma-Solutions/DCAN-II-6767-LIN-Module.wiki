@@ -90,4 +90,4 @@ This confirm that device receive frame correctly, note that service byte (positi
 Feedback also contains reading data for reading requests such as send-receive LIN frames.
 
 ### LabVIEW Bundle
-Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder and use DCAN LIN Panel.vi to configure LIN parameters and send/recieve LIN frames.
+Download/Clone [DCAN-II 6767 repo](https://github.com/Dracma-Solutions/DCAN-II-6767-LIN-Module), you can find LabVIEW bundle at VIs folder and use DCAN LIN Panel.vi to configure LIN parameters and send/recieve LIN frames. Furthermore there are sub-VIs to build custom applications.
